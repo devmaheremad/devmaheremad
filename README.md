@@ -16,7 +16,7 @@
 
 ### Hi, I'm Maher 👋
 
-<p dir="rtl"><b>ماهر المشهراوي</b> · مهندس واجهات أمامية أول (Senior Frontend Engineer) من فلسطين · <a href="https://devmaheremad.com/ar/">الموقع بالعربية</a></p>
+<p dir="rtl"><b>ماهر المشهراوي</b> · خبير هندسة البرمجيات (Senior Frontend Engineer) من فلسطين · <a href="https://devmaheremad.com/ar/">الموقع بالعربية</a></p>
 
 I build fast, accessible **React** and **Next.js** frontends for **SaaS, e-commerce and booking** products. 5+ years, remote.
 I took an app from about **55% to 95%+ on Lighthouse**, built a **FIFA World Cup Qatar 2022** ticket-booking experience, and argued for **Next.js** as the foundation of a multi-store SaaS platform. I care about the decisions behind the pixels.
@@ -54,6 +54,20 @@ I took an app from about **55% to 95%+ on Lighthouse**, built a **FIFA World Cup
 ## 🚀 Selected work
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://devmaheremad.com/traderslocation-landing/"><img src="./assets/work/traderslocation.webp" alt="Trader$Location landing page screenshot" width="100%"></a>
+      <b>Trader$Location</b> · bilingual landing page (client)<br>
+      <sub>Next.js · React Three Fiber · GSAP · next-intl</sub><br>
+      <a href="https://devmaheremad.com/traderslocation-landing/">Preview</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://devmaheremad.com/sharyan/"><img src="./assets/work/sharyan.webp" alt="Aboud Al-Sharyan site screenshot" width="100%"></a>
+      <b>Aboud Al-Sharyan</b> · cinematic Arabic site (client)<br>
+      <sub>JavaScript · GSAP · Canvas · Web Audio</sub><br>
+      <a href="https://devmaheremad.com/sharyan/">Preview</a>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://hilarity-hq.vercel.app"><img src="./assets/work/hilarity.webp" alt="Hilarity HQ screenshot" width="100%"></a>
