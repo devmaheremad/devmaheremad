@@ -56,53 +56,75 @@ I took an app from about **55% to 95%+ on Lighthouse**, built a **FIFA World Cup
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://www.thesailors.ai/"><img src="./assets/work/sailors-ai.webp" alt="The Sailors website screenshot" width="100%"></a>
+      <b>The Sailors</b> · company website (client)<br>
+      <sub>Next.js · TypeScript · three.js · GSAP</sub><br>
+      <a href="https://www.thesailors.ai/">Live</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://thesailors.art/"><img src="./assets/work/sailors-art.webp" alt="The Sailors ART website screenshot" width="100%"></a>
+      <b>The Sailors ART</b> · events company website (client)<br>
+      <sub>Next.js · TypeScript · three.js (GLSL) · GSAP</sub><br>
+      <a href="https://thesailors.art/">Live</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://coffeetalks.co/"><img src="./assets/work/coffeetalk-launch.webp" alt="CoffeeTalk launch site screenshot" width="100%"></a>
+      <b>CoffeeTalk</b> · launch site for an AI coffee app (client)<br>
+      <sub>Vite · JavaScript · GSAP · Three.js</sub><br>
+      <a href="https://coffeetalks.co/">Live</a>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://devmaheremad.com/traderslocation-landing/"><img src="./assets/work/traderslocation.webp" alt="Trader$Location landing page screenshot" width="100%"></a>
       <b>Trader$Location</b> · bilingual landing page (client)<br>
       <sub>Next.js · React Three Fiber · GSAP · next-intl</sub><br>
       <a href="https://devmaheremad.com/traderslocation-landing/">Preview</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://devmaheremad.com/sharyan/"><img src="./assets/work/sharyan.webp" alt="Aboud Al-Sharyan site screenshot" width="100%"></a>
       <b>Aboud Al-Sharyan</b> · cinematic Arabic site (client)<br>
       <sub>JavaScript · GSAP · Canvas · Web Audio</sub><br>
       <a href="https://devmaheremad.com/sharyan/">Preview</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://hilarity-hq.vercel.app"><img src="./assets/work/hilarity.webp" alt="Hilarity HQ screenshot" width="100%"></a>
       <b>Hilarity HQ</b> · video sharing platform<br>
       <sub>Next.js · TypeScript · Redux Toolkit · Material UI</sub><br>
       <a href="https://hilarity-hq.vercel.app">Live</a> · <a href="https://github.com/devmaheremad/hilarity-hq">Code</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://devmaheremad.com/tuby/"><img src="./assets/work/tuby.webp" alt="Tuby screenshot" width="100%"></a>
       <b>Tuby</b> · data-driven video browser<br>
       <sub>React · TypeScript · Zustand · React.lazy + Suspense</sub><br>
       <a href="https://devmaheremad.com/tuby/">Live</a> · <a href="https://github.com/devmaheremad/tuby">Code</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://devmaheremad.com/gosto-ecommerce/"><img src="./assets/work/gosto.webp" alt="Gosto Modern Ecommerce screenshot" width="100%"></a>
       <b>Gosto Modern Ecommerce</b> · storefront<br>
       <sub>React · TypeScript · Material UI · Swiper</sub><br>
       <a href="https://devmaheremad.com/gosto-ecommerce/">Live</a> · <a href="https://github.com/devmaheremad/gosto-ecommerce">Code</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://devmaheremad.com/coffeetalkdash/home"><img src="./assets/work/coffee-talk.webp" alt="Coffee Talk dashboard screenshot" width="100%"></a>
       <b>Coffee Talk</b> · business dashboard<br>
       <sub>JavaScript · Bootstrap · Chart.js</sub><br>
       <a href="https://devmaheremad.com/coffeetalkdash/home">Live</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://devmaheremad.com/aldahran"><img src="./assets/work/dahran.webp" alt="Dhahran Schools screenshot" width="100%"></a>
       <b>Dhahran Schools</b> · education website<br>
       <sub>HTML · Sass · JavaScript</sub><br>
       <a href="https://devmaheremad.com/aldahran">Live</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://devmaheremad.com/Mars-master"><img src="./assets/work/mars.webp" alt="Mars Technology screenshot" width="100%"></a>
       <b>Mars Technology</b> · company website<br>
